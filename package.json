@@ -1,0 +1,41 @@
+{
+  "name": "google-health-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Google Health/Fitbit metrics",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "npm run build && node --test test/**/*.test.mjs",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "google-health",
+    "fitbit",
+    "typescript"
+  ],
+  "author": "Jamie Temple",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JamieTemple/google-health-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JamieTemple/google-health-mcp-server/issues"
+  },
+  "homepage": "https://github.com/JamieTemple/google-health-mcp-server#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
